@@ -114,7 +114,7 @@
     </div>
 
     <div style="margin:30px 0px; text-align:center; width:100% ;">
-       <span style="font-size:20px; font-weight:bold"> Liste des personnes enregistrées pour l' IT GALA 2023  </span>
+       <span style="font-size:20px; font-weight:bold"> Liste des personnes enregistrées pour l' IT GALA 2025  </span>
     </div>
 
     <table class="table">

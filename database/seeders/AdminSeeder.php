@@ -8,133 +8,104 @@ use App\Models\User;
 use Illuminate\Database\Seeder;
 use Spatie\Permission\Models\Role;
 use Illuminate\Support\Facades\Hash;
-use Spatie\Permission\Models\Permission;
 
 class AdminSeeder extends Seeder
 {
     /**
      * Run the database seeds.
-     *
-     * @return void
      */
-    public function run()
+    public function run(): void
     {
-        $gala = Gala::create([
+        // Création du gala
+        $gala = Gala::firstOrCreate([
             'annee' => '2022-2023',
+        ], [
             'nomPco1' => 'Atta Adjoumani',
             'nomPco2' => 'Brye Oceanne',
             'nbPlace' => 200
         ]);
 
-
-        $role = Role::create(['name'=> 'Super@Administrateur']);
-
-        Role::create(['name'=> 'Administrateur']);
-
-        //caissière
-        Role::create(['name'=> 'Caissiere']);
-        Role::create(['name'=> 'Controlleur']);
-        Role::create(['name'=> 'participant']);
-
-        // Permission::create(['name' => 'restaurant']);
-        // Permission::create(['name' => 'comite nuit']);
-        // Permission::create(['name' => 'hackaton']);
-
-
-        $user = User::create([
-            'name' => '@dmin.istrateur',
-            'email' => 'adminGala@C2E.com',
-            'password' => Hash::make("@Gala@2k22@"),
-            'isAdmin' => true
+        $gala = Gala::firstOrCreate([
+            'annee' => '2024-2025',
+        ], [
+            'nomPco1' => 'BOKA Anessi',
+            'nomPco2' => 'YORO Laura',
+            'nbPlace' => 200
         ]);
 
+        // Création des rôles
+        $roles = ['Super@Administrateur', 'Administrateur', 'Caissiere', 'Controlleur', 'participant'];
+        foreach ($roles as $roleName) {
+            Role::firstOrCreate(['name' => $roleName]);
+        }
 
-        $user->assignRole('Super@Administrateur') ;
+        // Utilisateur Super Admin
+        $superAdmin = User::firstOrCreate(
+            ['email' => 'adminGala@C2E.com'],
+            [
+                'name' => '@dmin.istrateur',
+                'password' => Hash::make(env('DEFAULT_ADMIN_PASSWORD', '@Gala@2k22@')),
+                'isAdmin' => true
+            ]
+        );
+        $superAdmin->assignRole('Super@Administrateur');
 
-        $caissiere1 = User::create([
-            'name' => '@Caissiere',
-            'email' => 'adminGala@C2E.com',
-            'password' => Hash::make("@Gala@2k22@"),
-            'isAdmin' => true
-        ]);
+        // Autres utilisateurs
+        $users = [
+            [
+                'name' => '@Caissiere',
+                'email' => 'adminGala@C2Ecaisse.com',
+                'role' => 'Caissiere'
+            ],
+            [
+                'name' => '@Participant',
+                'email' => 'adminGala@C2Eparticipant.com',
+                'role' => 'participant'
+            ],
+            [
+                'name' => '@Controlleur',
+                'email' => 'adminGala@C2Econtrolleur.com',
+                'role' => 'Controlleur'
+            ],
+            [
+                'name' => 'Super@dministrateur',
+                'email' => 'adminGala@C2Eadmin.com',
+                'role' => 'Super@Administrateur'
+            ],
+        ];
 
+        foreach ($users as $data) {
+            $user = User::firstOrCreate(
+                ['email' => $data['email']],
+                [
+                    'name' => $data['name'],
+                    'password' => Hash::make(env('DEFAULT_ADMIN_PASSWORD', '@Gala@2k22@')),
+                    'isAdmin' => true
+                ]
+            );
+            $user->assignRole($data['role']);
+        }
 
-        $caissiere1->assignRole('Caissiere') ;
+        // Création des types de tickets
+        $tickets = [
+            ['libelle' => 'solo interne', 'prix' => 15000],
+            ['libelle' => 'solo externe', 'prix' => 15000],
+            ['libelle' => 'couple interne', 'prix' => 35000],   
+            ['libelle' => 'couple mixte', 'prix' => 40000],
+            ['libelle' => 'couple externe', 'prix' => 40000],
+            ['libelle' => 'duo interne', 'prix' => 35000],
+        ];
 
-        $participant1 = User::create([
-            'name' => '@Participant',
-            'email' => 'adminGala@C2E.com',
-            'password' => Hash::make("@Gala@2k22@"),
-            'isAdmin' => true
-        ]);
+        foreach ($tickets as $ticket) {
+            TypeTicket::firstOrCreate([
+                'libelle' => $ticket['libelle'],
+                'gala_id' => $gala->id
+            ], [
+                'prix' => $ticket['prix']
+            ]);
+        }
 
-
-        $participant1->assignRole('participant') ;
-
-        $controller1 = User::create([
-            'name' => '@Controlleur',
-            'email' => 'adminGala@C2E.com',
-            'password' => Hash::make("@Gala@2k22@"),
-            'isAdmin' => true
-        ]);
-
-
-        $controller1->assignRole('Controlleur') ;
-
-
-        $user1 = User::create([
-            'name' => 'Super@dministrateur',
-            'email' => 'adminGala@C2E.com',
-            'password' => Hash::make("@Gala@2k22@"),
-            'isAdmin' => true
-        ]);
-
-
-        $user1->assignRole('Super@Administrateur') ;
-
-
-
-        TypeTicket::create([
-            'libelle' => 'solo interne',
-            'prix' => 15000,
-            'gala_id' => $gala->id
-        ]);
-
-        TypeTicket::create([
-            'libelle' => 'solo externe',
-            'prix' => 15000,
-            'gala_id' => $gala->id
-        ]);
-
-        // TypeTicket::create([
-        //     'libelle' => 'couple interne',
-        //     'prix' => 35000,
-        //     'gala_id' => $gala->id
-        // ]);
-
-        // TypeTicket::create([
-        //     'libelle' => 'couple mixte',
-        //     'prix' => 40000,
-        //     'gala_id' => $gala->id
-        // ]);
-
-        // TypeTicket::create([
-        //     'libelle' => 'couple externe',
-        //     'prix' => 40000,
-        //     'gala_id' => $gala->id
-        // ]);
-
-        // TypeTicket::create([
-        //     'libelle' => 'duo interne',
-        //     'prix' => 35000,
-        //     'gala_id' => $gala->id
-        // ]);
-/*
-        TypeTicket::create([
-            'libelle' => 'duo interne',
-            'prix' => 35000,
-            'gala_id' => $gala->id
-        ]); */
-
+        // Message de confirmation
+        $this->command->info('AdminSeeder exécuté avec succès.');
     }
 }

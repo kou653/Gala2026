@@ -32,9 +32,7 @@
                 <a  href="{{ url('/dashboard') }}" class="flex pt-2 text-xl text-white px-4 py-2 text-myblue bg-white border border-white rounded-md shadow-md" href="">
                     Mon espace de vote
                 </a>
-
             @else
-
                 <a  href="{{route('login') }}" class="flex pt-2 text-xl text-white px-4 py-2 text-myblue bg-white border border-white rounded-md shadow-md" href="">
                     Se connecter
                 </a>

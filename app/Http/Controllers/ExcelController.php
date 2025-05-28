@@ -25,9 +25,10 @@ class ExcelController extends Controller
       }
       catch(Exception $e)
       {
+        echo $e->getMessage();
         $request->session()->flash('Warning', 'Certains étudiants sont déjà enregistrés ');
       }
-        return back();
+      return back();
     }
 
     public function exportExcel($type)

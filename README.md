@@ -1,12 +1,12 @@
-# ITGALA 2023
+# ITGALA 2025
 
-![gala ed](https://github.com/mrVaro/IT_GALA-2023/assets/62190055/3be9c881-0082-4235-a103-b4515ef86d50)
+![gala ed](https://github.com/mrVaro/IT_GALA-2025/assets/62190055/3be9c881-0082-4235-a103-b4515ef86d50)
 
-Bienvenue dans le projet ITGALA 2023 ! Cette application Laravel a été conçue et développée pour faciliter l'organisation d'un gala et la gestion des récompenses de l'établissement ITAWARDs.
+Bienvenue dans le projet ITGALA 2025 ! Cette application Laravel a été conçue et développée pour faciliter l'organisation d'un gala et la gestion des récompenses de l'établissement ITAWARDs.
 
 ## Description du projet
 
-ITGALA 2023 est une application web basée sur le framework Laravel qui permet d'inscrire les participants à un gala, de leur transmettre leurs tickets et de gérer la vérification à l'entrée grâce à des QR Codes. En plus de ces fonctionnalités, l'application offre également la possibilité de gérer les ITAWARDs, des récompenses internes de l'établissement.
+ITGALA 2025 est une application web basée sur le framework Laravel qui permet d'inscrire les participants à un gala, de leur transmettre leurs tickets et de gérer la vérification à l'entrée grâce à des QR Codes. En plus de ces fonctionnalités, l'application offre également la possibilité de gérer les ITAWARDs, des récompenses internes de l'établissement.
 
 ## Fonctionnalités clés
 

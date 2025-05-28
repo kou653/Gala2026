@@ -42,7 +42,7 @@ class pdfController extends Controller
         $groupes = Groupe::all();
 
         $data = [
-            'title' => 'IT GALA 2023',
+            'title' => 'IT GALA 2025',
             'date' => date('d-m-Y à h:i:s A'),
             'groupes' => $groupes
 

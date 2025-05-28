@@ -34,10 +34,10 @@ class EtudiantImport implements ToModel
             'matricule'     => $row[0],
             'nom'    => $row[1],
             'prenom'    => $row[2],
-            'email'    => 'esatic.student@gmail.com',
+            'email'    => $row[3], //'esatic.student@gmail.com',
             'genre'    => $row[3],
             'classe'    => $row[4],
-            'promotion'    => $row[5] ,
+            'promotion'    => $row[5],
             'user_id' => $user->id
         ]);
     }

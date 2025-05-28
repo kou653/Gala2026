@@ -68,7 +68,7 @@ class TicketController extends Controller
         $personne = personne::find($id) ;
 
         $maildata = [
-            'title' => 'Ticket IT GALA 2023',
+            'title' => 'Ticket IT GALA 2025',
             'personne' => $personne
         ];
 
@@ -105,10 +105,11 @@ class TicketController extends Controller
             session()->flash('success', 'Mail envoyé avec success.');
 
         } catch (\Throwable $th) {
+            echo $th->getMessage();
             session()->flash('Warning', 'Erreur d\'envoie du mail');
         }
 
-        return redirect()->back() ;
+        // return redirect()->back() ;
 
     }
 

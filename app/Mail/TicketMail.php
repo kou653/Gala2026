@@ -34,7 +34,7 @@ class TicketMail extends Mailable
     {
         return $this->markdown('mail.ticket-mail')
                 ->with('maildata', $this->maildata)
-                ->subject("IT GALA 2023")
+                ->subject("IT GALA 2025")
                 ->attachData($this->pdf->output(), $this->pdf_nom.".pdf");
     }
 }
