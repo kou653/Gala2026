@@ -34,7 +34,8 @@ module.exports = {
             myorange: colors.green,
             pink : colors.pink,
             orange:'#FFD700',
-            myblue:'#0f056b 	',
+            // myblue:'#0f056b 	',
+            myblue:'#000000	',
             
           },
 
