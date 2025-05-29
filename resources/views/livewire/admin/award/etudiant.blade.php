@@ -34,9 +34,12 @@
 
             <div class="pt-5 w-32 ml-3 px-2 py-2  ">
 
-                <select  wire:model='promotion' value="{{old('promotion')}}"
+                <!-- <select  wire:model='promotion' value="{{old('promotion')}}" -->
+                <select  wire:model='promotion'
                          class="relative w-full px-4 py-2 text-sm text-gray-600 placeholder-gray-400 bg-white border-gray-400 rounded outline-none form-select focus:border-coolGray-400 focus:outline-none focus:ring-coolGray-100">
-                        <option value="10">IT 11</option>
+                        <option value="13">IT 13</option>
+                        <option value="12">IT 12</option>
+                        <option value="11">IT 11</option>
                         <option value="10">IT 10</option>
                         <option value="9">IT 9</option>
                         <option value="8">IT 8</option>
@@ -128,7 +131,7 @@
 
                                             <div class="ml-4">
                                                 <div class="text-sm font-bold  text-gray-900 text-md">
-                                                    IT {{$etudiant->promotion}}
+                                                    {{$etudiant->promotion}}
                                                 </div>
                                             </div>
                                         </div>

@@ -28,8 +28,5 @@ class Etudiant extends Component
                                         ->Where('promotion', 'LIKE', "%{$this->promotion}%")
                                         ->paginate(8)
         ]);
-    }
-
-
-    
+    }    
 }

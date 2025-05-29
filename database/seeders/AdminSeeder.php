@@ -18,14 +18,6 @@ class AdminSeeder extends Seeder
     {
         // Création du gala
         $gala = Gala::firstOrCreate([
-            'annee' => '2022-2023',
-        ], [
-            'nomPco1' => 'Atta Adjoumani',
-            'nomPco2' => 'Brye Oceanne',
-            'nbPlace' => 200
-        ]);
-
-        $gala = Gala::firstOrCreate([
             'annee' => '2024-2025',
         ], [
             'nomPco1' => 'BOKA Anessi',
@@ -88,12 +80,9 @@ class AdminSeeder extends Seeder
 
         // Création des types de tickets
         $tickets = [
-            ['libelle' => 'solo interne', 'prix' => 15000],
-            ['libelle' => 'solo externe', 'prix' => 15000],
-            ['libelle' => 'couple interne', 'prix' => 35000],   
-            ['libelle' => 'couple mixte', 'prix' => 40000],
-            ['libelle' => 'couple externe', 'prix' => 40000],
-            ['libelle' => 'duo interne', 'prix' => 35000],
+            ['libelle' => 'Solo', 'prix' => 12000],
+            ['libelle' => 'Duo', 'prix' => 22000],
+            ['libelle' => 'VIP', 'prix' => 30000],
         ];
 
         foreach ($tickets as $ticket) {

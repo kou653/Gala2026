@@ -32,12 +32,12 @@ class EtudiantImport implements ToModel
 
         return new Etudiant([
             'matricule'     => $row[0],
-            'nom'    => $row[1],
-            'prenom'    => $row[2],
-            'email'    => $row[3], //'esatic.student@gmail.com',
-            'genre'    => $row[3],
-            'classe'    => $row[4],
-            'promotion'    => $row[5],
+            'nom'    => $row[2],
+            'prenom'    => $row[3],
+            'email'    => 'esatic.student@gmail.com',
+            'genre'    => $row[6],
+            'classe'    => $row[7],
+            'promotion'    => $row[8],
             'user_id' => $user->id
         ]);
     }
