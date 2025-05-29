@@ -3,10 +3,10 @@
 
 Bonjour {{ $maildata['personne']->nom }} {{ $maildata['personne']->prenom  }} !
 
-Le bureau du C2E tient à vous remercier pour l'achat de votre ticket de participation au GALA.
+Le bureau du C2E tient à vous remercier pour l'achat de votre ticket de participation au IT GALA 2025.
 Vous trouverez votre ticket de participation en pièce jointe.
 
-Rendez-vous le samedi 17 juin à 19H!
+Rendez-vous le Vendredi 13 juin à 19H!
 
 Cordialement,<br>
 
