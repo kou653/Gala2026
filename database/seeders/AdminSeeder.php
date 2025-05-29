@@ -36,7 +36,7 @@ class AdminSeeder extends Seeder
             ['email' => 'adminGala@C2E.com'],
             [
                 'name' => '@dmin.istrateur',
-                'password' => Hash::make(env('DEFAULT_ADMIN_PASSWORD', '@Gala@2k22@')),
+                'password' => Hash::make(env('DEFAULT_ADMIN_PASSWORD', '@Gala@2k25@')),
                 'isAdmin' => true
             ]
         );
@@ -71,7 +71,7 @@ class AdminSeeder extends Seeder
                 ['email' => $data['email']],
                 [
                     'name' => $data['name'],
-                    'password' => Hash::make(env('DEFAULT_ADMIN_PASSWORD', '@Gala@2k22@')),
+                    'password' => Hash::make(env('DEFAULT_ADMIN_PASSWORD', '@Gala@2k25@')),
                     'isAdmin' => true
                 ]
             );
