@@ -82,11 +82,9 @@ Route::middleware([
 
         Route::get('/liste/nomines', App\Http\Livewire\Admin\Award\Liste::class)->name('admin.award.liste') ;
 
-
-
     });
 
-        Route::group(['middleware' => ['role:@Caissiere']], function () {
+    Route::group(['middleware' => ['role:Caissiere']], function () {
 
         Route::get('/etudiant', function(){
             return view('admin.etudiant');
