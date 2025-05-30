@@ -86,6 +86,13 @@ Route::middleware([
 
     });
 
+        Route::group(['middleware' => ['role:@Caissiere']], function () {
+
+        Route::get('/etudiant', function(){
+            return view('admin.etudiant');
+        })->name('admin.etudiants');
+    });
+
 
 
     Route::group(['middleware' => ['role:participant']], function () {
