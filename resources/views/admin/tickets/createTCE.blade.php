@@ -149,14 +149,14 @@
                                         @enderror
                                     </div>
 
-                                    <div class="col-span-2 pt-0 mb-3">
+                                    <!-- <div class="col-span-2 pt-0 mb-3">
                                         <label class="font-bold "> Profession de l'Homme </label>
                                         <input type="text" placeholder="matricule de l'homme"   name='profession_h' value="{{old("profession_h")}}"
                                         class="relative w-full px-3 py-2 text-sm text-gray-600 placeholder-gray-400 bg-white border-gray-400 rounded outline-none focus:border-coolGray-400 focus:outline-none focus:ring-coolGray-100" />
                                         @error('profession_h')
                                                 <div class="text-sm font-thin text-center text-red-600">{{ $errors->first('profession_h') }}  </div>
                                         @enderror
-                                    </div>
+                                    </div> -->
 
                                     
 

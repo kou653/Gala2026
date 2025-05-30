@@ -15,30 +15,32 @@ class EtudiantImport implements ToModel
     * @return \Illuminate\Database\Eloquent\Model|null
     */
     public function model(array $row)
-    {
-
-        // request()->validate([
-        //     'name' => 'required|string|unique:users'
-        // ]);
-
-        $user = User::create(
-            [
-                'name' => $row[0],
-                'email' => $row[3],
-                'password' => Hash::make('StudentEs@t1c')
-            ]);
-
-        $user->assignRole('participant') ;
-
-        return new Etudiant([
-            'matricule'     => $row[0],
-            'nom'    => $row[2],
-            'prenom'    => $row[3],
-            'email'    => 'esatic.student@gmail.com',
-            'genre'    => $row[6],
-            'classe'    => $row[7],
-            'promotion'    => $row[8],
-            'user_id' => $user->id
-        ]);
+{
+    // Vérifie si un étudiant avec ce matricule existe déjà
+    if (Etudiant::where('matricule', $row[0])->exists()) {
+        return null; // Ignore cette ligne
     }
+
+    // Création du nouvel utilisateur
+    $user = User::create([
+        'name' => $row[0],
+        'email' => $row[3],
+        'password' => Hash::make('StudentEs@t1c'),
+    ]);
+
+    $user->assignRole('participant');
+
+    // Création de l'étudiant lié à l'utilisateur
+    return new Etudiant([
+        'matricule'  => $row[0],
+        'nom'        => $row[2],
+        'prenom'     => $row[3],
+        'email'      => 'esatic.student@gmail.com',
+        'genre'      => $row[6],
+        'classe'     => $row[7],
+        'promotion'  => $row[8],
+        'user_id'    => $user->id,
+    ]);
+}
+
 }

@@ -26,7 +26,7 @@ background-position: center;
         }
 
         .owner-name {
-            font-size: 37px;
+            font-size: 28px;
             text-align: center;
             margin-bottom: 110px;
         }

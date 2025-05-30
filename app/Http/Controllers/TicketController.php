@@ -82,7 +82,7 @@ class TicketController extends Controller
         $m = Crypt::encryptString('Esatic@'.$code );
 
 
-        $qr = base64_encode(QrCode::format('svg')->size(200)->errorCorrection('H')->generate($m));
+        $qr = base64_encode(QrCode::format('svg')->size(200)->color(0, 0, 0)->errorCorrection('H')->generate($m));
         $data = [
 
             'type' => $type,
@@ -109,7 +109,7 @@ class TicketController extends Controller
             session()->flash('Warning', 'Erreur d\'envoie du mail');
         }
 
-        // return redirect()->back() ;
+        return redirect()->back() ;
 
     }
 
@@ -144,6 +144,30 @@ class TicketController extends Controller
         return view('admin.tickets.create', compact(['categories', 'etat', 'nb_place_dispo'])) ;
     }
 
+    public function createSolo()
+    {
+        $gala = Gala::orderBy('created_at', 'DESC')->first() ;
+        $categorie = TypeTicket::where('gala_id', $gala->id)->where('libelle', 'Solo')->first() ;
+
+        return view('admin.tickets.createTCI', compact('categorie')) ;
+    }
+
+    public function createDuo()
+    {
+        $gala = Gala::orderBy('created_at', 'DESC')->first() ;
+        $categorie = TypeTicket::where('gala_id', $gala->id)->where('libelle', 'Duo')->first() ;
+
+        return view('admin.tickets.createTCI', compact('categorie')) ;
+    }
+
+    public function createVIP()
+    {
+        $gala = Gala::orderBy('created_at', 'DESC')->first() ;
+        $categorie = TypeTicket::where('gala_id', $gala->id)->where('libelle', 'VIP')->first() ;
+
+        return view('admin.tickets.createTCI', compact('categorie')) ;
+    }
+
     public function createTCI()
     {
         $gala = Gala::orderBy('created_at', 'DESC')->first() ;
@@ -165,7 +189,7 @@ class TicketController extends Controller
     {
         $gala = Gala::orderBy('created_at', 'DESC')->first() ;
         $categorie = TypeTicket::where('gala_id', $gala->id)
-                    ->where('libelle', 'solo interne')->first() ;
+                    ->where('libelle', 'Solo')->first() ;
 
         return view('admin.tickets.createTSI', compact('categorie')) ;
     }
@@ -174,7 +198,7 @@ class TicketController extends Controller
     {
         $gala = Gala::orderBy('created_at', 'DESC')->first() ;
         $categorie = TypeTicket::where('gala_id', $gala->id)
-                        ->where('libelle', 'solo externe')->first() ;
+                        ->where('libelle', 'Solo')->first() ;
 
         return view('admin.tickets.createTSE', compact('categorie')) ;
     }
@@ -183,14 +207,32 @@ class TicketController extends Controller
     {
         $gala = Gala::orderBy('created_at', 'DESC')->first() ;
         $categorie = TypeTicket::where('gala_id', $gala->id)
-                        ->where('libelle', 'couple mixte')->first() ;
+                        ->where('libelle', 'Duo')->first() ;
 
         return view('admin.tickets.createTCM', compact('categorie')) ;
     }
+
+    public function createVIPE()
+    {
+        $gala = Gala::orderBy('created_at', 'DESC')->first() ;
+        $categorie = TypeTicket::where('gala_id', $gala->id)
+                        ->where('libelle', 'VIP')->first() ;
+
+        return view('admin.tickets.createTCM', compact('categorie')) ;
+    }
+
     public function createTDI()
     {
         $gala = Gala::orderBy('created_at', 'DESC')->first() ;
-        $categorie = TypeTicket::where('gala_id', $gala->id)->where('libelle', 'duo interne')->first() ;
+        $categorie = TypeTicket::where('gala_id', $gala->id)->where('libelle', 'Duo')->first() ;
+
+        return view('admin.tickets.createTDI', compact('categorie')) ;
+    }
+
+    public function createVIPI()
+    {
+        $gala = Gala::orderBy('created_at', 'DESC')->first() ;
+        $categorie = TypeTicket::where('gala_id', $gala->id)->where('libelle', 'VIP')->first() ;
 
         return view('admin.tickets.createTDI', compact('categorie')) ;
     }

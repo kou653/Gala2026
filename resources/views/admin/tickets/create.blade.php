@@ -90,12 +90,16 @@
                                     
                                 </div>
 
+                                
 
-                                <!-- <div class="col-span-2 bg-white shadow-xl rounded-md md:h-64 h-32 font-bold px-4 py-2 pt-0 mb-3">
+                                
+
+
+                                <div class="col-span-2 bg-white shadow-xl rounded-md md:h-64 h-32 font-bold px-4 py-2 pt-0 mb-3">
                                     <div class=" flex flex-col h-full">
 
                                         <div class="flex items-center justify-center h-full w-full">
-                                             Couple Mixte
+                                             Couple Mixte (Interne/Externe)
                                         </div>
                                        
                                         @if($etat)
@@ -111,7 +115,7 @@
                                     <div class=" flex flex-col h-full">
 
                                         <div class="flex items-center justify-center h-full w-full">
-                                             Couple Duo
+                                             Couple Interne
                                         </div>
                                        
                                         @if($etat)
@@ -121,10 +125,27 @@
                                         @endif
                                     </div>
                                     
-                                </div> -->
+                                </div>
                                
+                                <div class="col-span-2 bg-white shadow-xl rounded-md md:h-64 h-32 font-bold px-4 py-2 pt-0 mb-3">
+                                    <div class=" flex flex-col h-full">
+
+                                        <div class="flex items-center justify-center h-full w-full">
+                                             Couple VIP
+                                        </div>
+                                       
+                                        @if($etat)
+                                        <div class="text-center py-2">
+                                            <a class="px-4 py-2 rounded-md font-bold bg-myblue text-white" href="{{route('admin.ticket.create.vip')}}"> Enregistrer </a>
+                                        </div>
+                                        @endif
+                                    </div>
+                                    
+                                </div>
 
                             </div>
+
+                            
                                 
                                              
                         </div>
