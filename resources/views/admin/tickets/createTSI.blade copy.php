@@ -141,7 +141,7 @@
 
                                     <div class=" col-span-2 pt-0 mb-3">
                                         <label class="font-bold "> Prix du Ticket </label>
-                                        <input type="text" disabled value="{{$categorie}} F CFA "
+                                        <input type="text" disabled value="{{$categorie->prix}} F CFA "
                                         class="relative w-full px-3 font-bold py-2 text-md  placeholder-gray-400 bg-white border-gray-400 rounded outline-none focus:border-coolGray-400 focus:outline-none focus:ring-coolGray-100" />
 
                                     </div>
