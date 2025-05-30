@@ -30,17 +30,15 @@ class EtudiantImport implements ToModel
 
     $user->assignRole('participant');
 
-    // Création de l'étudiant lié à l'utilisateur
-    return new Etudiant([
-        'matricule'  => $row[0],
-        'nom'        => $row[2],
-        'prenom'     => $row[3],
-        'email'      => 'esatic.student@gmail.com',
-        'genre'      => $row[6],
-        'classe'     => $row[7],
-        'promotion'  => $row[8],
-        'user_id'    => $user->id,
-    ]);
-}
-
+        return new Etudiant([
+            'matricule'     => $row[0],
+            'nom'    => $row[2],
+            'prenom'    => $row[3],
+            'email'    => 'esatic.student@gmail.com',
+            'genre'    => $row[6],
+            'classe'    => $row[7],
+            'promotion'    => $row[8],
+            'user_id' => $user->id
+        ]);
+    }
 }
