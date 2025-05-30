@@ -82,7 +82,7 @@ class TicketController extends Controller
         $m = Crypt::encryptString('Esatic@'.$code );
 
 
-        $qr = base64_encode(QrCode::format('svg')->size(200)->errorCorrection('H')->generate($m));
+        $qr = base64_encode(QrCode::format('svg')->size(200)->color(0, 0, 0)->errorCorrection('H')->generate($m));
         $data = [
 
             'type' => $type,
@@ -109,7 +109,7 @@ class TicketController extends Controller
             session()->flash('Warning', 'Erreur d\'envoie du mail');
         }
 
-        // return redirect()->back() ;
+        return redirect()->back() ;
 
     }
 
