@@ -253,7 +253,7 @@ class TicketController extends Controller
             'matricule_f' => 'required|string'
         ]);
 
-        $typeTicket = TypeTicket::where('libelle', 'couple interne')->first() ;
+        $typeTicket = TypeTicket::where('libelle', 'Solo')->first() ;
 
         $gala = Gala::orderBy('created_at', 'DESC')->first() ;
 
