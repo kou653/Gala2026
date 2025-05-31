@@ -131,14 +131,13 @@ class TicketController extends Controller
         }
 
         $nb_max_tickets = $gala->nbPlace ;
-
         $etat = false ;
         if($nb_tickets <= $nb_max_tickets)
         {
             $etat = true ;
         }
 
-        $nb_place_dispo = $nb_max_tickets - $nb_tickets ;
+        $nb_place_dispo = $nb_max_tickets - $nb_tickets;
 
 
         return view('admin.tickets.create', compact(['categories', 'etat', 'nb_place_dispo'])) ;
@@ -357,7 +356,7 @@ class TicketController extends Controller
             'matricule' => 'required|min:10',
         ]);
 
-        $typeTicket = TypeTicket::where('libelle', 'solo interne')->first() ;
+        $typeTicket = TypeTicket::where('libelle', 'Solo')->first() ;
 
         $gala = Gala::orderBy('created_at', 'DESC')->first() ;
 
@@ -405,7 +404,7 @@ class TicketController extends Controller
             ]);
 
 
-            $code = 'ITGALA23-00'.$ticket->id ;
+            $code = 'ITGALA25-00'.$ticket->id ;
             $ticket->code = $code ;
             $ticket->save() ;
 
@@ -435,7 +434,7 @@ class TicketController extends Controller
             'profession' => 'required|string',
         ]);
 
-        $typeTicket = TypeTicket::where('libelle', 'solo externe')->first() ;
+        $typeTicket = TypeTicket::where('libelle', 'Solo')->first() ;
 
         $gala = Gala::orderBy('created_at', 'DESC')->first() ;
 
@@ -462,7 +461,7 @@ class TicketController extends Controller
         ]);
 
 
-        $code = 'ITGALA23-00'.$ticket->id ;
+        $code = 'ITGALA25-00'.$ticket->id ;
         $ticket->code = $code ;
         $ticket->save() ;
 
@@ -540,7 +539,7 @@ class TicketController extends Controller
             'matricule' => 'required|string|min:10',
         ]);
 
-        $typeTicket = TypeTicket::where('libelle', 'couple mixte')->first() ;
+        $typeTicket = TypeTicket::where('libelle', 'Duo')->first() ;
 
         $gala = Gala::orderBy('created_at', 'DESC')->first() ;
 
@@ -625,7 +624,7 @@ class TicketController extends Controller
             'matricule_2' => 'required|string'
         ]);
 
-        $typeTicket = TypeTicket::where('libelle', 'duo interne')->first() ;
+        $typeTicket = TypeTicket::where('libelle', 'Duo')->first() ;
 
         $gala = Gala::orderBy('created_at', 'DESC')->first() ;
 
@@ -685,7 +684,7 @@ class TicketController extends Controller
                     'ticket_id' => $ticket->id
                 ]);
 
-                $code = 'ITGALA23-00'.$ticket->id ;
+                $code = 'ITGALA25-00'.$ticket->id ;
                 $ticket->code = $code ;
                 $ticket->save() ;
 
