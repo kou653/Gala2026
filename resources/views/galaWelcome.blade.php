@@ -55,13 +55,14 @@ particles.js container
 
 <!DOCTYPE html>
 <html lang="fr">
-
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>IT Gala 2025 - Hollywood Met Gala Black and Gold</title>
-		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
-			rel="stylesheet" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+			rel="stylesheet"
+		/>
 		<style>
 			/* Global Styles */
 			* {
@@ -153,9 +154,11 @@ particles.js container
 				justify-content: center;
 				align-items: flex-start;
 				padding: 0 50px;
-				background: linear-gradient(135deg,
+				background: linear-gradient(
+						135deg,
 						rgba(0, 0, 0, 0.8),
-						rgba(0, 0, 0, 0.6)),
+						rgba(0, 0, 0, 0.6)
+					),
 					url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%23B8860B;stop-opacity:0.3"/><stop offset="50%" style="stop-color:%23FFD700;stop-opacity:0.2"/><stop offset="100%" style="stop-color:%23DAA520;stop-opacity:0.1"/></linearGradient></defs><polygon fill="url(%23g)" points="0,0 400,300 800,100 1000,400 1000,0"/><polygon fill="url(%23g)" points="200,400 600,700 1000,500 1000,1000 0,1000 0,600"/></svg>');
 				background-size: cover;
 				background-position: center;
@@ -169,9 +172,11 @@ particles.js container
 				left: 0;
 				right: 0;
 				bottom: 0;
-				background: radial-gradient(circle at 70% 30%,
-						rgba(255, 184, 0, 0.1) 0%,
-						transparent 50%);
+				background: radial-gradient(
+					circle at 70% 30%,
+					rgba(255, 184, 0, 0.1) 0%,
+					transparent 50%
+				);
 			}
 
 			.hero-content {
@@ -192,17 +197,18 @@ particles.js container
 			}
 
 			.gold-text {
-				background: linear-gradient(135deg,
-						#ffb800 0%,
-						#ff8c00 50%,
-						#daa520 100%);
+				background: linear-gradient(
+					135deg,
+					#ffb800 0%,
+					#ff8c00 50%,
+					#daa520 100%
+				);
 				-webkit-background-clip: text;
 				-webkit-text-fill-color: transparent;
 				background-clip: text;
 				display: block;
 				animation: shimmer 3s ease-in-out infinite;
 			}
-
 			.hero-overlay {
 				position: absolute;
 				top: 0;
@@ -242,7 +248,6 @@ particles.js container
 				flex-wrap: wrap;
 				gap: 16px;
 			}
-
 			.hero p {
 				font-size: 1.1rem;
 				line-height: 1.6;
@@ -443,9 +448,11 @@ particles.js container
 				top: 0;
 				bottom: 0;
 				width: 4px;
-				background: linear-gradient(to bottom,
-						rgba(255, 215, 0, 0.8),
-						rgba(255, 215, 0, 0.3));
+				background: linear-gradient(
+					to bottom,
+					rgba(255, 215, 0, 0.8),
+					rgba(255, 215, 0, 0.3)
+				);
 				border-radius: 2px;
 			}
 
@@ -498,10 +505,12 @@ particles.js container
 			/* Awards Section */
 			.awards-section {
 				padding: 100px 50px;
-				background: linear-gradient(135deg,
-						#0f1419 0%,
-						#1a2332 50%,
-						#0f1419 100%);
+				background: linear-gradient(
+					135deg,
+					#0f1419 0%,
+					#1a2332 50%,
+					#0f1419 100%
+				);
 				position: relative;
 			}
 
@@ -566,9 +575,11 @@ particles.js container
 				left: 0;
 				right: 0;
 				bottom: 0;
-				background: linear-gradient(135deg,
-						rgba(251, 191, 36, 0.03) 0%,
-						rgba(245, 158, 11, 0.03) 100%);
+				background: linear-gradient(
+					135deg,
+					rgba(251, 191, 36, 0.03) 0%,
+					rgba(245, 158, 11, 0.03) 100%
+				);
 				opacity: 0;
 				transition: opacity 0.3s ease;
 				z-index: -1;
@@ -628,9 +639,11 @@ particles.js container
 			.floating-circle {
 				position: absolute;
 				border-radius: 50%;
-				background: radial-gradient(circle,
-						rgba(251, 191, 36, 0.1) 0%,
-						transparent 70%);
+				background: radial-gradient(
+					circle,
+					rgba(251, 191, 36, 0.1) 0%,
+					transparent 70%
+				);
 				animation: float 6s ease-in-out infinite;
 			}
 
@@ -682,8 +695,7 @@ particles.js container
 				left: 0;
 				width: 100%;
 				height: 100%;
-				background-color: rgba(0, 0, 0, 0.65);
-				/* sombre pour lisibilité */
+				background-color: rgba(0, 0, 0, 0.65); /* sombre pour lisibilité */
 				z-index: 1;
 			}
 
@@ -756,7 +768,6 @@ particles.js container
 			}
 
 			@keyframes shimmer {
-
 				0%,
 				100% {
 					opacity: 1;
@@ -780,7 +791,6 @@ particles.js container
 			}
 
 			@keyframes float {
-
 				0%,
 				100% {
 					transform: translateY(0px) rotate(0deg);
@@ -796,7 +806,6 @@ particles.js container
 				body {
 					width: 100%;
 				}
-
 				.header {
 					padding: 15px 20px;
 				}
@@ -819,7 +828,6 @@ particles.js container
 
 				.logo {
 					font-size: 20px;
-					width: 100px;
 				}
 
 				.nav a {
@@ -882,11 +890,7 @@ particles.js container
 	<body>
 		<!-- Header -->
 		<header class="header">
-			<div class="shrink-0 flex items-center">
-                    <a href="#">
-                        <x-jet-application-mark class="block h-9 w-auto" />
-                    </a>
-                </div>
+			<div class="logo">IT Gala 2025</div>
 			<nav class="nav">
 				<a href="#accueil">Accueil</a>
 				<a href="#galerie">Galerie</a>
@@ -912,19 +916,19 @@ particles.js container
 					et l'élégance à ESATIC.
 				</p>
 				<div class="hero-buttons">
-					@if (Route::has('login'))
+                    @if (Route::has('login'))
 
-						@auth
-							<a href="{{ url('/dashboard') }}" class="btn btn-primary" href="">
-								Mon espace de vote
-							</a>
-						@else
-							<a href="{{route('login') }}" class="btn btn-primary">Voter Maintenant</a>
+            @auth
+                <a  href="{{ url('/dashboard') }}" class="btn btn-primary" href="">
+                    Mon espace de vote
+                </a>
+            @else
+            <a href="{{route('login') }}" class="btn btn-primary">Voter Maintenant</a>
+                
 
+            @endauth
 
-						@endauth
-
-					@endif
+        @endif
 				</div>
 			</div>
 		</section>
@@ -992,7 +996,7 @@ particles.js container
 
 				<div class="gallery-item">
 					<div class="gallery-placeholder">
-						<img src="{{asset('img/7B7A0665.png')}}" alt="Salle de réception" />
+                    <img src="{{asset('img/7B7A0665.png')}}" alt="Salle de réception" />
 					</div>
 					<div class="gallery-item-content">
 						<span class="gallery-item-tag">Défilé</span>
@@ -1021,9 +1025,14 @@ particles.js container
 					<div class="info-card">
 						<div class="info-card-header">
 							<div class="info-card-title">
-								<svg class="info-card-icon" fill="currentColor" viewBox="0 0 20 20">
+								<svg
+									class="info-card-icon"
+									fill="currentColor"
+									viewBox="0 0 20 20"
+								>
 									<path
-										d="M6 2a1 1 0 000 2h8a1 1 0 100-2H6zM3 6a3 3 0 013-3h8a3 3 0 013 3v8a3 3 0 01-3 3H6a3 3 0 01-3-3V6z" />
+										d="M6 2a1 1 0 000 2h8a1 1 0 100-2H6zM3 6a3 3 0 013-3h8a3 3 0 013 3v8a3 3 0 01-3 3H6a3 3 0 01-3-3V6z"
+									/>
 								</svg>
 								Date
 							</div>
@@ -1037,9 +1046,14 @@ particles.js container
 					<div class="info-card">
 						<div class="info-card-header">
 							<div class="info-card-title">
-								<svg class="info-card-icon" fill="currentColor" viewBox="0 0 20 20">
+								<svg
+									class="info-card-icon"
+									fill="currentColor"
+									viewBox="0 0 20 20"
+								>
 									<path
-										d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" />
+										d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+									/>
 								</svg>
 								Lieu
 							</div>
@@ -1053,9 +1067,14 @@ particles.js container
 					<div class="info-card">
 						<div class="info-card-header">
 							<div class="info-card-title">
-								<svg class="info-card-icon" fill="currentColor" viewBox="0 0 20 20">
+								<svg
+									class="info-card-icon"
+									fill="currentColor"
+									viewBox="0 0 20 20"
+								>
 									<path
-										d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+										d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+									/>
 								</svg>
 								Tickets
 							</div>
@@ -1071,9 +1090,14 @@ particles.js container
 					<div class="info-card">
 						<div class="info-card-header">
 							<div class="info-card-title">
-								<svg class="info-card-icon" fill="currentColor" viewBox="0 0 20 20">
+								<svg
+									class="info-card-icon"
+									fill="currentColor"
+									viewBox="0 0 20 20"
+								>
 									<path
-										d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z" />
+										d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"
+									/>
 								</svg>
 								Dress Code
 							</div>
@@ -1086,12 +1110,15 @@ particles.js container
 				</div>
 
 				<!-- Timeline -->
-				<h3 class="gold-text" style="
+				<h3
+					class="gold-text"
+					style="
 						font-size: 24px;
 						font-weight: bold;
 						text-align: center;
 						margin-bottom: 48px;
-					">
+					"
+				>
 					Programme d'Activités
 				</h3>
 				<div class="timeline">
@@ -1157,7 +1184,7 @@ particles.js container
 							</div>
 						</div>
 					</div>
-					<div class="timeline-item">
+                    <div class="timeline-item">
 						<div class="timeline-dot">8</div>
 						<div class="timeline-content">
 							<div class="timeline-card">
@@ -1165,7 +1192,7 @@ particles.js container
 							</div>
 						</div>
 					</div>
-					<div class="timeline-item">
+                    <div class="timeline-item">
 						<div class="timeline-dot">9</div>
 						<div class="timeline-content">
 							<div class="timeline-card">
@@ -1173,7 +1200,7 @@ particles.js container
 							</div>
 						</div>
 					</div>
-					<div class="timeline-item">
+                    <div class="timeline-item">
 						<div class="timeline-dot">10</div>
 						<div class="timeline-content">
 							<div class="timeline-card">
@@ -1391,5 +1418,4 @@ particles.js container
 			}
 		</script>
 	</body>
-
 </html>
