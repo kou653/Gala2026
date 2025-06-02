@@ -2,7 +2,7 @@
 
     <x-slot name="header">
         <h2 class=" text-xl font-bold text-gray-800 leading-tight">
-            {{ __('IT AWARD 2022') }}
+            {{ __('IT AWARD 2025') }}
         </h2>
     </x-slot>
 
