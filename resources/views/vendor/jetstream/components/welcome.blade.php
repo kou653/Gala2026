@@ -21,33 +21,26 @@
 </div>
 
 <div class="bg-gray-200 bg-opacity-25 grid grid-cols-1 md:grid-cols-2">
-    <div class="p-6">
-        <div class="flex items-center">
-            <div class="ml-4 text-lg text-gray-600 leading-7 font-semibold"><a href="#">Première Partie</a></div>
-        </div>
-
-        <div class="ml-12">
-            <div class="mt-2 text-sm text-gray-500">
-                <ul>
-                    <ol> Le panel </ol>
-                    <ol> Miss et Mister IT </ol>
-                    <ol> IT awards </ol>
-                </ul>
-            </div>
-
-        </div>
-    </div>
+    
 
     <div class="p-6 border-t border-gray-200 md:border-t-0 md:border-l">
         <div class="flex items-center">
-            <div class="ml-4 text-lg text-gray-600 leading-7 font-semibold"><a href="#">Seconde partie</a></div>
+            <div class="ml-4 text-lg text-gray-600 leading-7 font-semibold"><a href="#">CHRONOGRAMME</a></div>
         </div>
 
         <div class="ml-12">
             <div class="mt-2 text-sm text-gray-500">
                 <ul>
-                    <ol> Prestation d'artisites </ol>
-                    <ol> Defilés  </ol>
+                    <ol> Grand Bilan de l’année </ol>
+                    <ol> Remise de prix (IT Awards)  </ol>
+                    <ol> Défilé </ol>
+                    <ol> Nuit des couronnées  </ol>
+                    <ol> Tombola, Quizz et mini jeux </ol>
+                    <ol> Prestation d’artiste  </ol>
+                    <ol> Prestation de danse </ol>
+                    <ol> Cérémonie des roses  </ol>
+                    <ol> La scène d’or : Concours de slam et de chant </ol>
+                    <ol> Bal poussière </ol>
                 </ul>
             </div>
 
