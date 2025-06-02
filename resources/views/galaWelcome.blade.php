@@ -883,7 +883,7 @@ particles.js container
 		<!-- Header -->
 		<header class="header">
 			<div class="logo">
-				<x-jet-application-logo class="block h-12 w-auto" />
+				<x-jet-application-logo class="block h-12 w-100" />
 
 			</div>
 			<nav class="nav">
