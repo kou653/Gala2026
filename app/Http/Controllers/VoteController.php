@@ -20,17 +20,19 @@ class VoteController extends Controller
         $gala = Gala::orderBy('created_at', 'DESC')->first();
 
         if (Auth::user()->etudiant) {
-            preg_match('/\d+/', $etudiant->promotion, $matches);
-    $indicePromotion = $matches[0] ?? null;
+            $etu = Auth::user()->etudiant;
+            preg_match('/\d+/', $etu->promotion, $matches);
+            // $indicePromotion = Auth::user()->etudiant->promotion;
+            $indicePromotion = $matches[0] ?? null;
 
-    $categories = Categorie::where('gala_id', $gala->id)
-        ->when($indicePromotion, function ($query) use ($indicePromotion) {
-            $query->where(function ($q) use ($indicePromotion) {
-                $q->where('indicePromotion', 0)
-                  ->orWhere('indicePromotion', $indicePromotion);
-            });
-        })
-        ->get();
+            $categories = Categorie::where('gala_id', $gala->id)
+                ->where(function ($q) use ($indicePromotion) {
+                    $q->where('indicePromotion', 0)
+                        ->orWhere('indicePromotion', $indicePromotion);
+                })->get();
+        } else {
+            $categories = Categorie::where('gala_id', $gala->id)->get();
+        }
 
         $gala = Gala::orderBy('created_at', 'DESC')->first();
 
