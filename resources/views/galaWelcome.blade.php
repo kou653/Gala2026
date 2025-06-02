@@ -819,6 +819,7 @@ particles.js container
 
 				.logo {
 					font-size: 20px;
+					width: 100px;
 				}
 
 				.nav a {
