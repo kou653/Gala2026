@@ -1,6 +1,8 @@
 # ITGALA 2025
 
-![gala ed](https://github.com/mrVaro/IT_GALA-2025/assets/62190055/3be9c881-0082-4235-a103-b4515ef86d50)
+![
+    
+](https://github.com/mrVaro/IT_GALA-2025/assets/62190055/3be9c881-0082-4235-a103-b4515ef86d50)
 
 Bienvenue dans le projet ITGALA 2025 ! Cette application Laravel a été conçue et développée pour faciliter l'organisation d'un gala et la gestion des récompenses de l'établissement ITAWARDs.
 
