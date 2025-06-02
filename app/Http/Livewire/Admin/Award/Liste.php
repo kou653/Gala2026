@@ -26,7 +26,7 @@ class Liste extends Component
 
             'categories' => Categorie::where('gala_id', $gala->id )->get(),
             'nomines' => Nomine::Where('categorie_id', 'LIKE', "%{$this->categorie}%")->paginate(8)
-                    ->where('promotion', 'LIKE', "%{$this->promotion}%")
+                    // ->where('promotion', 'LIKE', "%{$this->promotion}%")
                     // where(
                     //     function($q){
                     //         $q->where('nom', 'LIKE', "%{$this->nom}%")->orWhere('prenom', 'LIKE', "%{$this->nom}%") ;
