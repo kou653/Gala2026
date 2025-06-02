@@ -882,8 +882,8 @@ particles.js container
 	<body>
 		<!-- Header -->
 		<header class="header">
-			<div class="shrink-0 flex items-center logo">
-                    <a href="{{ route('dashboard', null, false) }}">
+			<div class="shrink-0 flex items-center">
+                    <a href="#">
                         <x-jet-application-mark class="block h-9 w-auto" />
                     </a>
                 </div>
