@@ -46,7 +46,8 @@ class NomineController extends Controller
         $request->validate([
             'photo' => 'required|image|mimes:jpg,png,jpeg,gif,svg|max:2048',
             'matricule' => 'required|min:10',
-            'categorie' => 'required'
+            'categorie' => 'required',
+            'description' => 'nullable|string|max:10000',
         ]);
 
 
@@ -92,12 +93,12 @@ class NomineController extends Controller
                     {
                         $request->photo->move(public_path('images'), $imageName);
                     }
-
                     $nomine = Nomine::create([
                         'photo' => $imagePath,
                         'user_id' => $user->id,
                         'categorie_id' => $categorie->id,
-                        'gala_id' => $gala->id
+                        'gala_id' => $gala->id,
+                        'description' => $request->description
                     ]);
             
                     session()->flash('success', $etudiant->nom.' '.$etudiant->prenom.' enregistré avec succes.');

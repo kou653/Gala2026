@@ -93,6 +93,12 @@
                                         @enderror
                                     </div>
 
+                                    <div class="col-span-2 pt-0 mb-3">
+                                        <label class="font-bold "> Description</label>
+                                        <input type="text" placeholder="Descripption" name='description' value="{{old("description")}}"
+                                        class="relative w-full px-3 py-2 text-sm text-gray-600 placeholder-gray-400 bg-white border-gray-400 rounded outline-none focus:border-coolGray-400 focus:outline-none focus:ring-coolGray-100" />
+                                    </div>
+
 
                                     <div class=" col-span-2 pt-0 mb-3">
                                         <label class="font-bold "> Catégorie </label>
