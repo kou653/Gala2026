@@ -27,7 +27,7 @@ class CategorieNomine extends Component
 
         return view('livewire.admin.parametres.categorie-nomine',
             [
-                '' => Categorie::where('gala_id', $gala->id)
+                'categories' => Categorie::where('gala_id', $gala->id)
                                         ->orderBy('created_at', 'DESC')->paginate(6),
             
             ]
