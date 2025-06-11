@@ -1039,7 +1039,7 @@ particles.js container
 							<div class="info-card-subtitle">Quand?</div>
 						</div>
 						<div class="info-card-content">
-							<p>13 Février 2025 - 19h00</p>
+							<p>13 Juin 2025 - 19h00</p>
 						</div>
 					</div>
 
