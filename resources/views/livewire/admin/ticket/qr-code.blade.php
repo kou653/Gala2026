@@ -87,10 +87,8 @@
 
     <x-slot name="scripts">
 
-        <!-- <script src="{{ asset('js/vue.js') }}"></script>
-        <script src="{{ asset('js/vueQrCode.js') }}"></script> -->
-<script src="https://cdn.jsdelivr.net/npm/vue@2.6.14/dist/vue.min.js"></script>
-<script src="https://unpkg.com/vue-qrcode-reader@2.3.5/dist/vue-qrcode-reader.browser.js"></script>
+        <script src="{{ asset('js/vue.js') }}"></script>
+        <script src="{{ asset('js/vueQrCode.js') }}"></script>
 
         <script>
             var app = new Vue({
