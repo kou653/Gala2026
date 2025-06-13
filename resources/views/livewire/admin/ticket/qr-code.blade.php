@@ -98,11 +98,10 @@
                 el: '#app',
                 methods: {
                     onDecode(decodedString) {
-                        console.log("QR Code détecté :", decodedString);
-                        this.message = decodedString;
-                        this.seen = true
-                        document.getElementById("Qrcodevalue").value = this.message
-                    }
+console.log("QR Code détecté :", decodedString);
+    this.seen = true;
+    document.getElementById("Qrcodevalue").value = decodedString;
+    alert("QR code détecté et champ mis à jour: " + decodedString);                    }
                 },
                 data: {
                     message: 'Hello Vue!',
