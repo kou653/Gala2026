@@ -21,7 +21,7 @@ class pdfController extends Controller
         $tickets = Ticket::where('gala_id', $gala->id)->get();
 
         $data = [
-            'title' => 'IT GALA 2022',
+            'title' => 'IT GALA 2025',
             'date' => date('d-m-Y à h:i:s A'),
             'tickets' => $tickets
 
@@ -74,7 +74,7 @@ class pdfController extends Controller
         }
 
         $data = [
-            'title' => 'IT GALA 2022',
+            'title' => 'IT GALA 2025',
             'date' => date('d-m-Y à h:i:s A'),
             'categories' => $categories,
             'promotionWinner' =>$promotionWinner
