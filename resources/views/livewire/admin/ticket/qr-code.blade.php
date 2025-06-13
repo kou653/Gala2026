@@ -74,7 +74,7 @@
         @endphp
 
         <div class="flex items-center justify-center h-32 py-4">
-            <form action="{{ $route }}"method="POST">
+            <form action="{{ $route }}" method="POST">
                 @csrf
                 <input id="Qrcodevalue" name='qrcodeValue' type="hidden">
                 <button v-if="seen" type="submit" class="px-3 py-2 font-bold text-white bg-indigo-800 rounded-md">
@@ -95,15 +95,16 @@
                 el: '#app',
                 methods: {
                     onDecode(decodedString) {
-console.log("QR Code détecté :", decodedString);
-    alert("QR code détecté : " + decodedString); // Pour être sûr que ça détecte
-    this.seen = true;
-    document.getElementById("Qrcodevalue").value = decodedString;                },
-                data: {
-                    message: 'Hello Vue!',
-                    seen: false
-                }
-            })
+                        console.log("QR Code détecté :", decodedString);
+                        alert("QR code détecté : " + decodedString); // Pour être sûr que ça détecte
+                        this.seen = true;
+                        document.getElementById("Qrcodevalue").value = decodedString;
+                    },
+                    data: {
+                        message: 'Hello Vue!',
+                        seen: false
+                    }
+                }})
         </script>
 
     </x-slot>
