@@ -87,6 +87,9 @@
 
     <x-slot name="scripts">
 
+    <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+<script src="https://unpkg.com/vue-qrcode-reader/dist/vue-qrcode-reader.browser.js"></script>
+
         <script src="{{ asset('js/vue.js') }}"></script>
         <script src="{{ asset('js/vueQrCode.js') }}"></script>
 
