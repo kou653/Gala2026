@@ -95,6 +95,7 @@
                 el: '#app',
                 methods: {
                     onDecode(decodedString) {
+                        console.log("QR Code détecté :", decodedString);
                         this.message = decodedString;
                         this.seen = true
                         document.getElementById("Qrcodevalue").value = this.message
