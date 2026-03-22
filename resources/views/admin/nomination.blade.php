@@ -120,8 +120,8 @@
                                     <div class=" col-span-2 pt-0  mb-3">
                                         <label class="font-bold "> Photo du nominé </label>
                                         <input type="file" class="text-xs md:text-xl" name="photo" />
-                                        @error('import_photo')
-                                            <div class="font-semibold text-center text-red-600">{{ $errors->first('import_photo') }}  </div>
+                                        @error('photo')
+                                            <div class="font-semibold text-center text-red-600">{{ $errors->first('photo') }}  </div>
                                         @enderror
 
                                     </div>

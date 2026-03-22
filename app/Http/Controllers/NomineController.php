@@ -56,7 +56,7 @@ class NomineController extends Controller
         $categorie = Categorie::where('id', $request->categorie)->first() ;
         $nbNomine = Nomine::where('categorie_id' ,$categorie->id)->count();
 
-        if($categorie->nbMax >= $nbNomine )
+        if($categorie->nbMax > $nbNomine )
         {
 
             $etudiant = Etudiant::where('matricule', $request->matricule)->first() ;
@@ -65,7 +65,7 @@ class NomineController extends Controller
             {
                 $user = User::where('id', $etudiant->user_id)->first();
 
-                $exist = Nomine::where('user_id', $user->id)->first();
+                $exist = Nomine::where('user_id', $user->id)->where('categorie_id', $categorie->id)->first();
 
                 if($exist)
                 {
